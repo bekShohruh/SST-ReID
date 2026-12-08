@@ -1,0 +1,23 @@
+{
+  "source_archive": "SST_REID_CODE_REVIEW_PRIVATE_20261207_153418.zip",
+  "release_status": "HOLD_FOR_LOCAL_CHECKPOINT_EVALUATION_AND_LICENSE",
+  "file_count": 160,
+  "source_bytes": 594933,
+  "legacy_sources_skipped": 62,
+  "detected_private_path_files": [],
+  "python_files": 58,
+  "note": "Binaries and dataset images excluded. Legacy scripts with private absolute paths excluded rather than silently rewritten.",
+  "public_release_gate": "HOLD_OWNERSHIP_LICENSE_AND_WINDOWS_CHECKPOINT_EVAL",
+  "tests_performed": [
+    "Python AST compile (58 scripts)",
+    "pure NumPy Market cross-camera retrieval scoring",
+    "random-input model forward sst_full, no_transformer, eff_avg, eff_gem on torch 2.10.0 CPU"
+  ],
+  "tests_not_yet_performed": [
+    "Windows BAT execution on user workstation",
+    "strict original SST checkpoints restore",
+    "full Market-1501 retrieval metric replay",
+    "third-party code licensing review"
+  ],
+  "source_path_notes": "62 excluded local-dependent/third-party source files from private review archive; see docs/OMITTED_PRIVATE_PATH_SOURCES.csv"
+}

@@ -1,0 +1,4 @@
+custom_protocol,model,seeds,rank1_mean,rank1_sample_sd,mAP_mean,mAP_sample_sd,queries,gallery
+MOT20-derived temporal reappearance (custom),sst_full,3,62.69151138716356,0.7864770150402686,34.350401574837164,0.5366115440412444,1610,13263
+MOT20-derived temporal reappearance (custom),no_transformer,3,62.96066252587991,0.5209004399755318,34.589475618859474,0.5754880812423575,1610,13263
+MOT20-derived temporal reappearance (custom),eff_avg,3,62.608695652173914,0.3458238734677028,33.732447720819906,0.4457621590869115,1610,13263

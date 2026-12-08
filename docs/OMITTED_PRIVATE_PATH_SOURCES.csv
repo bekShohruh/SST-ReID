@@ -1,0 +1,63 @@
+repository_relative_path,reason
+reproduction/experiment_sources/04_OSNet/SST_REID_OSNET_MATCHED_3SEED_v1/00_DIAGNOSE_PATHS.bat,local path dependency; retained privately; needs independent refactor
+reproduction/experiment_sources/04_OSNet/SST_REID_OSNET_MATCHED_3SEED_v1/_python_env.bat,local path dependency; retained privately; needs independent refactor
+reproduction/experiment_sources/04_OSNet/SST_REID_OSNET_MATCHED_3SEED_v1/README_OSNET.txt,local path dependency; retained privately; needs independent refactor
+reproduction/experiment_sources/04_OSNet/SST_REID_OSNET_MATCHED_3SEED_v1/README_REPRODUCIBILITY.md,local path dependency; retained privately; needs independent refactor
+reproduction/experiment_sources/04_OSNet/SST_REID_OSNET_MATCHED_3SEED_v1/market_reviewer_train.py,local path dependency; retained privately; needs independent refactor
+reproduction/experiment_sources/04_OSNet/SST_REID_OSNET_MATCHED_3SEED_v1/README.txt,local path dependency; retained privately; needs independent refactor
+reproduction/experiment_sources/04_OSNet/SST_REID_OSNET_MATCHED_3SEED_v1/osnet_upstream/osnet.py,upstream third-party source pending license review
+reproduction/experiment_sources/07_Results_Finalizer/SST_REID_FINAL_RESULTS_CONSOLIDATOR_v1/_python_env.bat,local path dependency; retained privately; needs independent refactor
+reproduction/experiment_sources/07_Results_Finalizer/SST_REID_FINAL_RESULTS_CONSOLIDATOR_v1/01_INCLUDE_NEW_RESULTS_AND_REGENERATE.bat,local path dependency; retained privately; needs independent refactor
+reproduction/experiment_sources/07_Results_Finalizer/SST_REID_FINAL_RESULTS_CONSOLIDATOR_v1/README_REPRODUCIBILITY.md,local path dependency; retained privately; needs independent refactor
+reproduction/experiment_sources/07_Results_Finalizer/SST_REID_FINAL_RESULTS_CONSOLIDATOR_v1/README_START_HERE.txt,local path dependency; retained privately; needs independent refactor
+reproduction/experiment_sources/07_Results_Finalizer/SST_REID_FINAL_RESULTS_CONSOLIDATOR_v1/finalize_results.py,local path dependency; retained privately; needs independent refactor
+reproduction/experiment_sources/05_MARS_MOT20/SST_REID_MARS_MOT20_REVIEWER_v1/mot20_manifest.py,local path dependency; retained privately; needs independent refactor
+reproduction/experiment_sources/05_MARS_MOT20/SST_REID_MARS_MOT20_REVIEWER_v1/protocol_utils.py,local path dependency; retained privately; needs independent refactor
+reproduction/experiment_sources/05_MARS_MOT20/SST_REID_MARS_MOT20_REVIEWER_v1/_python_env.bat,local path dependency; retained privately; needs independent refactor
+reproduction/experiment_sources/05_MARS_MOT20/SST_REID_MARS_MOT20_REVIEWER_v1/README_REPRODUCIBILITY.md,local path dependency; retained privately; needs independent refactor
+reproduction/experiment_sources/05_MARS_MOT20/SST_REID_MARS_MOT20_REVIEWER_v1/08_FIX_MARS_LAYOUT_AND_AUDIT.bat,local path dependency; retained privately; needs independent refactor
+reproduction/experiment_sources/05_MARS_MOT20/SST_REID_MARS_MOT20_REVIEWER_v1/CONFIG_LOCAL.bat,local path dependency; retained privately; needs independent refactor
+reproduction/experiment_sources/05_MARS_MOT20/SST_REID_MARS_MOT20_REVIEWER_v1/mot20_find_original.py,local path dependency; retained privately; needs independent refactor
+reproduction/experiment_sources/05_MARS_MOT20/SST_REID_MARS_MOT20_REVIEWER_v1/README_PATCH.txt,local path dependency; retained privately; needs independent refactor
+reproduction/experiment_sources/05_MARS_MOT20/SST_REID_MARS_MOT20_REVIEWER_v1/11_CONFIGURE_VERIFIED_MOT20.py,local path dependency; retained privately; needs independent refactor
+reproduction/experiment_sources/05_MARS_MOT20/SST_REID_MARS_MOT20_REVIEWER_v1/mot20_transfer.py,local path dependency; retained privately; needs independent refactor
+reproduction/experiment_sources/05_MARS_MOT20/SST_REID_MARS_MOT20_REVIEWER_v1/README_START_HERE.txt,local path dependency; retained privately; needs independent refactor
+reproduction/experiment_sources/05_MARS_MOT20/SST_REID_MARS_MOT20_REVIEWER_v1/README_MOT20_MANIFEST_RECOVERY.txt,local path dependency; retained privately; needs independent refactor
+reproduction/experiment_sources/05_MARS_MOT20/SST_REID_MARS_MOT20_REVIEWER_v1/diagnose_paths.py,local path dependency; retained privately; needs independent refactor
+reproduction/experiment_sources/02_CUHK03_Original/SST_REID_CUHK03_UNIFIED_v1/README_PATH_FIXED.txt,local path dependency; retained privately; needs independent refactor
+reproduction/experiment_sources/02_CUHK03_Original/SST_REID_CUHK03_UNIFIED_v1/_python_env.bat,local path dependency; retained privately; needs independent refactor
+reproduction/experiment_sources/02_CUHK03_Original/SST_REID_CUHK03_UNIFIED_v1/README_REPRODUCIBILITY.md,local path dependency; retained privately; needs independent refactor
+reproduction/experiment_sources/02_CUHK03_Original/SST_REID_CUHK03_UNIFIED_v1/diagnose_cuhk.py,local path dependency; retained privately; needs independent refactor
+reproduction/experiment_sources/02_CUHK03_Original/SST_REID_CUHK03_UNIFIED_v1/cuhk_train.py,local path dependency; retained privately; needs independent refactor
+reproduction/experiment_sources/02_CUHK03_Original/SST_REID_CUHK03_UNIFIED_v1/README_START_HERE.txt,local path dependency; retained privately; needs independent refactor
+reproduction/experiment_sources/02_CUHK03_Original/SST_REID_CUHK03_UNIFIED_v1/osnet_upstream/osnet.py,upstream third-party source pending license review
+reproduction/experiment_sources/06_Reviewer_Extra/SST_REID_ADDITIONAL_EXPERIMENTS_v1/provenance_audit.py,local path dependency; retained privately; needs independent refactor
+reproduction/experiment_sources/06_Reviewer_Extra/SST_REID_ADDITIONAL_EXPERIMENTS_v1/_python_env.bat,local path dependency; retained privately; needs independent refactor
+reproduction/experiment_sources/06_Reviewer_Extra/SST_REID_ADDITIONAL_EXPERIMENTS_v1/README_REPRODUCIBILITY.md,local path dependency; retained privately; needs independent refactor
+reproduction/experiment_sources/06_Reviewer_Extra/SST_REID_ADDITIONAL_EXPERIMENTS_v1/CONFIG_LOCAL.bat,local path dependency; retained privately; needs independent refactor
+reproduction/experiment_sources/06_Reviewer_Extra/SST_REID_ADDITIONAL_EXPERIMENTS_v1/market_reviewer_train.py,local path dependency; retained privately; needs independent refactor
+reproduction/experiment_sources/06_Reviewer_Extra/SST_REID_ADDITIONAL_EXPERIMENTS_v1/experiment_helpers.py,local path dependency; retained privately; needs independent refactor
+reproduction/experiment_sources/06_Reviewer_Extra/SST_REID_ADDITIONAL_EXPERIMENTS_v1/README_START_HERE.txt,local path dependency; retained privately; needs independent refactor
+reproduction/experiment_sources/06_Reviewer_Extra/SST_REID_ADDITIONAL_EXPERIMENTS_v1/ilids_data.py,local path dependency; retained privately; needs independent refactor
+reproduction/experiment_sources/06_Reviewer_Extra/SST_REID_ADDITIONAL_EXPERIMENTS_v1/osnet_upstream/osnet.py,upstream third-party source pending license review
+reproduction/experiment_sources/01_Market1501/SST_REID_REVIEWER_MARKET_v7/00_DIAGNOSE_PATHS.bat,local path dependency; retained privately; needs independent refactor
+reproduction/experiment_sources/01_Market1501/SST_REID_REVIEWER_MARKET_v7/_python_env.bat,local path dependency; retained privately; needs independent refactor
+reproduction/experiment_sources/01_Market1501/SST_REID_REVIEWER_MARKET_v7/README_REPRODUCIBILITY.md,local path dependency; retained privately; needs independent refactor
+reproduction/experiment_sources/01_Market1501/SST_REID_REVIEWER_MARKET_v7/market_reviewer_train.py,local path dependency; retained privately; needs independent refactor
+reproduction/experiment_sources/01_Market1501/SST_REID_REVIEWER_MARKET_v7/README_START_HERE.txt,local path dependency; retained privately; needs independent refactor
+reproduction/experiment_sources/01_Market1501/SST_REID_REVIEWER_MARKET_v7/06_REUSE_MARKET_EVIDENCE.bat,local path dependency; retained privately; needs independent refactor
+reproduction/experiment_sources/01_Market1501/SST_REID_REVIEWER_MARKET_v7/README.txt,local path dependency; retained privately; needs independent refactor
+reproduction/experiment_sources/02_CUHK03_6Model/SST_REID_CUHK03_COMPLETE_TABLE_v1/_python_env.bat,local path dependency; retained privately; needs independent refactor
+reproduction/experiment_sources/02_CUHK03_6Model/SST_REID_CUHK03_COMPLETE_TABLE_v1/README_START_HERE.md,local path dependency; retained privately; needs independent refactor
+reproduction/experiment_sources/02_CUHK03_6Model/SST_REID_CUHK03_COMPLETE_TABLE_v1/README_REPRODUCIBILITY.md,local path dependency; retained privately; needs independent refactor
+reproduction/experiment_sources/02_CUHK03_6Model/SST_REID_CUHK03_COMPLETE_TABLE_v1/diagnose_cuhk.py,local path dependency; retained privately; needs independent refactor
+reproduction/experiment_sources/02_CUHK03_6Model/SST_REID_CUHK03_COMPLETE_TABLE_v1/prepare_models.py,local path dependency; retained privately; needs independent refactor
+reproduction/experiment_sources/02_CUHK03_6Model/SST_REID_CUHK03_COMPLETE_TABLE_v1/cuhk_train.py,local path dependency; retained privately; needs independent refactor
+reproduction/experiment_sources/02_CUHK03_6Model/SST_REID_CUHK03_COMPLETE_TABLE_v1/osnet_upstream/osnet.py,upstream third-party source pending license review
+reproduction/experiment_sources/03_iLIDS_VID/SST_REID_ILIDS_VIDEO_v1/_python_env.bat,local path dependency; retained privately; needs independent refactor
+reproduction/experiment_sources/03_iLIDS_VID/SST_REID_ILIDS_VIDEO_v1/README_REPRODUCIBILITY.md,local path dependency; retained privately; needs independent refactor
+reproduction/experiment_sources/03_iLIDS_VID/SST_REID_ILIDS_VIDEO_v1/06_LOCATE_ILIDS.bat,local path dependency; retained privately; needs independent refactor
+reproduction/experiment_sources/03_iLIDS_VID/SST_REID_ILIDS_VIDEO_v1/README_START_HERE.txt,local path dependency; retained privately; needs independent refactor
+reproduction/experiment_sources/03_iLIDS_VID/SST_REID_ILIDS_VIDEO_v1/ilids_data.py,local path dependency; retained privately; needs independent refactor
+results/official_summaries/dataset_protocol_audit.json,contains private absolute filesystem provenance; not for public release
+results/official_summaries/mot20_manifest_audit.json,contains private absolute filesystem provenance; not for public release

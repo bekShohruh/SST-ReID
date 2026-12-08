@@ -1,0 +1,68 @@
+{
+  "title": "SST-ReID Market-1501 checkpoint evaluation seed 2026",
+  "protocol": "Market-1501 single-query, same-PID-same-camera excluded, -1 junk excluded, PID0 negative",
+  "preflight_hash_verified": true,
+  "valid_queries": 3368,
+  "gallery_after_junk_exclusion": 15913,
+  "dataset_test_folder_images": 19732,
+  "models": [
+    {
+      "variant": "AvgPool",
+      "checkpoint_model_key": "eff_avg",
+      "seed": 2026,
+      "rank1_pct": 91.7458432304038,
+      "rank5_pct": 97.41686460807601,
+      "rank10_pct": 98.45605700712589,
+      "mAP_pct": 80.9507031001134,
+      "valid_queries": 3368,
+      "gallery_after_junk_removal": 15913,
+      "original_result_sha256": "300e696e23eb759984cda3f80bef8ca9a57f8ccf83d47da8f4bd2f7577d2c640",
+      "checkpoint_sha256": "948a0b887ab5b20c1a02ccea0155e9f95f742776c66fc082ea2c23f39f49820c"
+    },
+    {
+      "variant": "GeM",
+      "checkpoint_model_key": "eff_gem",
+      "seed": 2026,
+      "rank1_pct": 90.88479809976246,
+      "rank5_pct": 96.94180522565321,
+      "rank10_pct": 98.15914489311164,
+      "mAP_pct": 79.10652916663068,
+      "valid_queries": 3368,
+      "gallery_after_junk_removal": 15913,
+      "original_result_sha256": "3a6e368f8caa3eea5a3f3b9a22adf6a838becac4236a71f4e527809b94df7d91",
+      "checkpoint_sha256": "a957d63672161380e06426a1e0099b1d8632c5f3f3866485bfe9273986ed6525"
+    },
+    {
+      "variant": "SST_full",
+      "checkpoint_model_key": "sst_full",
+      "seed": 2026,
+      "rank1_pct": 91.80522565320665,
+      "rank5_pct": 97.32779097387173,
+      "rank10_pct": 98.57482185273159,
+      "mAP_pct": 81.31840329314156,
+      "valid_queries": 3368,
+      "gallery_after_junk_removal": 15913,
+      "original_result_sha256": "768b8340408aa19e1a50e52b880425c0aa488dbe5f7bc273a0e748631a087a62",
+      "checkpoint_sha256": "ec9b2d64f236c7239e43ca90f00359132a247f477ecef1c742e4bba9acfeb75f"
+    },
+    {
+      "variant": "SST_noTransformer",
+      "checkpoint_model_key": "no_transformer",
+      "seed": 2026,
+      "rank1_pct": 92.30997624703087,
+      "rank5_pct": 97.32779097387173,
+      "rank10_pct": 98.45605700712589,
+      "mAP_pct": 81.5225410412963,
+      "valid_queries": 3368,
+      "gallery_after_junk_removal": 15913,
+      "original_result_sha256": "624b24475d328bd68e9ff89a835322d28c081506de237d2e2540556aa32392db",
+      "checkpoint_sha256": "b1689ad27ddfa88189247e17d3dceca84d1f0d55d25c8037c7f97c1070da6897"
+    }
+  ],
+  "notes": [
+    "These are single-seed retrieval metrics, not 3-seed mean and SD.",
+    "Preflight recorded matching checkpoint hashes; provided result files do not themselves establish independent strict state_dict loading or precise environment parity.",
+    "No dataset images, trained weights, or private Windows filesystem paths are included.",
+    "Do not use these files to claim the entire public codebase is reproducible until source license and a clean-environment check are completed."
+  ]
+}

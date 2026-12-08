@@ -1,0 +1,14 @@
+PyPI release must follow successful GitHub publication and contributor rights approval.
+MIT LICENSE and PEP 639 license metadata have been prepared.
+
+1. Choose and verify an available PyPI distribution name. pyproject.toml currently uses: sstreid-research.
+2. Build and audit a source distribution and wheel: 04_BUILD_PYPI_DISTRIBUTIONS.bat.
+3. Install the wheel in a new isolated environment; rerun CLI metrics/demo/compare and checkpoint API.
+4. Configure PyPI Trusted Publisher for the correct GitHub account/repository, with
+   workflow file .github/workflows/publish-pypi.yml and environment name 'pypi'.
+   Official instructions: https://docs.pypi.org/trusted-publishers/using-a-publisher/
+5. Have the workflow manually run (workflow_dispatch), with protected 'pypi' environment
+   and coauthor approval. DO NOT store PyPI API tokens in the repo.
+6. Only after success advertise: pip install sstreid-research[plots]
+
+PyPI distribution upload is not performed by this archive.

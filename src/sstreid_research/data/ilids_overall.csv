@@ -1,0 +1,4 @@
+model,n_splits,n_runs,min_seeds_per_split,aggregation,rank1_mean,rank1_sd_across_splits,rank5_mean,rank5_sd_across_splits,rank10_mean,rank10_sd_across_splits,mAP_mean,mAP_sd_across_splits
+eff_gem,10,30,3,equal weight to each official split; sample SD across split means,43.4,2.6000949650273344,71.8,3.1154291022399594,81.26666666666667,2.4163367165136624,56.4135811450357,1.9492702685669472
+no_transformer,10,30,3,equal weight to each official split; sample SD across split means,46.644444444444446,2.7286017462634486,75.64444444444445,2.5471143467066613,85.17777777777778,2.3565569732505045,59.69157397770562,1.8542738433371295
+sst_full,10,30,3,equal weight to each official split; sample SD across split means,47.6,2.7272943425173284,76.11111111111111,2.2030033122908206,84.93333333333334,2.0841027385821707,60.25860911851458,1.890796929789273

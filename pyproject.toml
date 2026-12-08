@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sstreid-research"
+version = "0.1.0rc1"
+description = "Research implementation and evaluation utilities for sparse spatial-semantic person Re-ID"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24"]
+keywords = ["person re-identification", "computer vision", "retrieval", "transformer", "reproducibility"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Intended Audience :: Science/Research",
+  "Programming Language :: Python :: 3",
+  "Topic :: Scientific/Engineering :: Artificial Intelligence"
+]
+
+[project.optional-dependencies]
+plots = ["matplotlib>=3.6"]
+models = ["torch>=2.1", "torchvision>=0.16", "Pillow>=9"]
+dev = ["pytest>=7", "build>=1.0", "twine>=5"]
+all = ["matplotlib>=3.6", "torch>=2.1", "torchvision>=0.16", "Pillow>=9"]
+
+[project.scripts]
+sstreid-research = "sstreid_research.cli:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+sstreid_research = ["data/*.csv"]

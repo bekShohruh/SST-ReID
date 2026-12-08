@@ -1,0 +1,3 @@
+model,device,gpu,params_training,params_retrieval,state_dict_size_mb,latency_ms_mean,latency_ms_sd,fps,gflops_thop_estimate,warmup,iterations_per_trial,trials,batch_size,note
+osnet_x0_25,cuda,NVIDIA GeForce GTX 1080,587127,201864,2.37526,18.010770199995022,0.25997185702864023,55.52233407543429,0.181895808,40,100,5,1,"Full FP32 inference. THOP GFLOPs, when available, is twice MACs and may omit unsupported ops."
+osnet_x0_5,cuda,NVIDIA GeForce GTX 1080,1015297,630034,4.109956,18.27834660001099,1.0975346540010182,54.70954358636567,0.580326656,40,100,5,1,"Full FP32 inference. THOP GFLOPs, when available, is twice MACs and may omit unsupported ops."

@@ -1,0 +1,4 @@
+dataset,model,official_splits,trained_runs,rank1_mean,rank1_sd_across_split_means,mAP_mean,mAP_sd_across_split_means,aggregation
+iLIDS-VID,eff_gem,10,30,43.4,2.6000949650273344,56.4135811450357,1.9492702685669472,equal weight to each official split; sample SD across split means
+iLIDS-VID,no_transformer,10,30,46.644444444444446,2.7286017462634486,59.69157397770562,1.8542738433371295,equal weight to each official split; sample SD across split means
+iLIDS-VID,sst_full,10,30,47.6,2.7272943425173284,60.25860911851458,1.890796929789273,equal weight to each official split; sample SD across split means

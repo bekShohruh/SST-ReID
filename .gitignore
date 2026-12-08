@@ -1,0 +1,34 @@
+# Local machine paths and outputs (not for GitHub)
+scripts/local_config.bat
+local_results/
+smoke_output/
+results/**/query_embeddings.pt
+results/**/gallery_embeddings.pt
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.engine
+*.jpg
+*.jpeg
+*.png
+*.mp4
+*.avi
+*.zip
+**/__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+.DS_Store
+
+# Keep generated paper-style comparison plots under version control
+!docs/figures/*.png
+!docs/figures/*.pdf
+# Never publish local authorizations or package uploads
+.local_publish_approved
+release_upload_logs/
+dist/
+build/
+*.egg-info/
+.pytest_cache/

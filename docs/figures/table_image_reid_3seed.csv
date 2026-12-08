@@ -1,0 +1,13 @@
+dataset,model,training_seeds,rank1_mean,rank1_sample_sd,mAP_mean,mAP_sample_sd,source_note
+Market-1501,EfficientNet-B0 AvgPool,3,91.87,0.17,80.96,0.01,"previous validated CUHK03-NP detected split, three seeds"
+CUHK03-NP detected,EfficientNet-B0 AvgPool,3,56.71,0.77,55.34,0.18,"previous validated CUHK03-NP detected split, three seeds"
+Market-1501,EfficientNet-B0 GeM,3,91.03,0.19,79.04,0.06,"2026 same CUHK03-NP detected split, three seeds"
+CUHK03-NP detected,EfficientNet-B0 GeM,3,56.21,0.33,54.23,0.18,"2026 same CUHK03-NP detected split, three seeds"
+Market-1501,OSNet-x0.25,3,73.86,0.24,51.74,0.15,"2026 same CUHK03-NP detected split, three seeds"
+CUHK03-NP detected,OSNet-x0.25,3,16.1,0.3,17.43,0.03,"2026 same CUHK03-NP detected split, three seeds"
+Market-1501,OSNet-x0.5,3,87.18,0.16,71.16,0.19,"2026 same CUHK03-NP detected split, three seeds"
+CUHK03-NP detected,OSNet-x0.5,3,35.43,0.33,34.82,0.16,"2026 same CUHK03-NP detected split, three seeds"
+Market-1501,"SST-ReID, full",3,92.04,0.21,81.33,0.09,"previous validated CUHK03-NP detected split, three seeds"
+CUHK03-NP detected,"SST-ReID, full",3,57.29,0.07,55.39,0.21,"previous validated CUHK03-NP detected split, three seeds"
+Market-1501,"SST-ReID, no Transformer",3,92.27,0.1,81.54,0.1,"previous validated CUHK03-NP detected split, three seeds"
+CUHK03-NP detected,"SST-ReID, no Transformer",3,57.6,0.95,55.87,0.22,"previous validated CUHK03-NP detected split, three seeds"

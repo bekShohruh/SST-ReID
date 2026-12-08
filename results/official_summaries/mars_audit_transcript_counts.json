@@ -1,0 +1,16 @@
+{
+  "provenance_note": "Counts transcribed from the user-pasted MARS metadata-audit stdout (not the original audit JSON). Replace with original reviewer_outputs/mars/mars_protocol_summary.json for strongest provenance.",
+  "metadata_test_tracklets_raw": 12180,
+  "metadata_train_tracklets_raw": 8298,
+  "total_query_indexes_raw": 1980,
+  "test_junk_tracklets_pid_minus1": 870,
+  "gallery_exclusive_usable_nonjunk": 9330,
+  "gallery_inclusive_usable_nonjunk": 11310,
+  "exclusive_valid_queries": 1840,
+  "exclusive_invalid_queries": 140,
+  "inclusive_valid_queries": 1980,
+  "inclusive_invalid_queries": 0,
+  "exclusive_invalid_reasons": {
+    "no_cross_camera_positive_query_exclusive": 140
+  }
+}

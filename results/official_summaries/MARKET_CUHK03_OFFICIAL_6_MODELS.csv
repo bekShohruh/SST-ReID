@@ -1,0 +1,7 @@
+﻿Model,Market Rank-1 (%),Market mAP (%),CUHK03-NP Rank-1 (%),CUHK03-NP mAP (%),CUHK trained seeds,Source/protocol
+EfficientNet-B0 AvgPool,91.87 ± 0.17,80.96 ± 0.01,56.71 ± 0.77,55.34 ± 0.18,3,"previous validated CUHK03-NP detected split, three seeds"
+EfficientNet-B0 GeM,91.03 ± 0.19,79.04 ± 0.06,56.21 ± 0.33,54.23 ± 0.18,3,"2026 same CUHK03-NP detected split, three seeds"
+"SST-ReID, no Transformer",92.27 ± 0.10,81.54 ± 0.10,57.60 ± 0.95,55.87 ± 0.22,3,"previous validated CUHK03-NP detected split, three seeds"
+"SST-ReID, full",92.04 ± 0.21,81.33 ± 0.09,57.29 ± 0.07,55.39 ± 0.21,3,"previous validated CUHK03-NP detected split, three seeds"
+OSNet-x0.25,73.86 ± 0.24,51.74 ± 0.15,16.10 ± 0.30,17.43 ± 0.03,3,"2026 same CUHK03-NP detected split, three seeds"
+OSNet-x0.5,87.18 ± 0.16,71.16 ± 0.19,35.43 ± 0.33,34.82 ± 0.16,3,"2026 same CUHK03-NP detected split, three seeds"
