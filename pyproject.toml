@@ -22,6 +22,8 @@ classifiers = [
 [project.optional-dependencies]
 plots = ["matplotlib>=3.6"]
 models = ["torch>=2.1", "torchvision>=0.16", "Pillow>=9"]
+video = ["opencv-python>=4.8"]
+video-yolo = ["opencv-python>=4.8", "ultralytics>=8.3"]
 dev = ["pytest>=7", "build>=1.0", "twine>=5"]
 all = ["matplotlib>=3.6", "torch>=2.1", "torchvision>=0.16", "Pillow>=9"]
 

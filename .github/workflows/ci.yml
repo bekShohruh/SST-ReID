@@ -12,6 +12,6 @@ jobs:
           python-version: '3.11'
       - run: python -m pip install --upgrade pip
       - run: python -m pip install -e ".[plots,dev]"
-      - run: python -m pytest tests/test_sstreid_public.py -q
+      - run: python -m pytest tests/test_sstreid_public.py tests/test_video_demo.py -q
       - run: python -m sstreid_research compare --output /tmp/sstreid_comparison
       - run: python -m build

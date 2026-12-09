@@ -1,0 +1,58 @@
+{
+  "market1501": {
+    "file": "sst_full_market1501.pt",
+    "variant": "sst_full",
+    "dataset": "Market1501",
+    "seed": 2026,
+    "source_sha256": "ec9b2d64f236c7239e43ca90f00359132a247f477ecef1c742e4bba9acfeb75f",
+    "sha256": "df646908c24df90a0d786348b1df5911500496f0553f5064734b724349523fed",
+    "embedding_dim": 1280,
+    "input_hw": [
+      256,
+      128
+    ],
+    "validation": "strict load and synthetic forward equivalence; benchmark not rerun"
+  },
+  "market1501_no_transformer": {
+    "file": "sst_no_transformer_market1501.pt",
+    "variant": "no_transformer",
+    "dataset": "Market1501",
+    "seed": 2026,
+    "source_sha256": "b1689ad27ddfa88189247e17d3dceca84d1f0d55d25c8037c7f97c1070da6897",
+    "sha256": "5b0a4314c6122c2c0f5de704245d26544620618c010060d4e4473d20e7d71407",
+    "embedding_dim": 1280,
+    "input_hw": [
+      256,
+      128
+    ],
+    "validation": "strict load and synthetic forward equivalence; benchmark not rerun"
+  },
+  "cuhk03": {
+    "file": "sst_full_cuhk03.pt",
+    "variant": "sst_full",
+    "dataset": "CUHK03_NP_detected",
+    "seed": 2026,
+    "source_sha256": "e2da2b726c4f3351f904cf6c73ead254dd37bd7349b3b469d16a9e0071a7e3e5",
+    "sha256": "820675fde6c613ffe8501834718d2f00d70d6ef0126709345bdf9d0fbc733197",
+    "embedding_dim": 1280,
+    "input_hw": [
+      256,
+      128
+    ],
+    "validation": "strict load and synthetic forward equivalence; benchmark not rerun"
+  },
+  "cuhk03_no_transformer": {
+    "file": "sst_no_transformer_cuhk03.pt",
+    "variant": "no_transformer",
+    "dataset": "CUHK03_NP_detected",
+    "seed": 2026,
+    "source_sha256": "7c147adf4ef2f46bab6766d3d3ee84281b8ed8947e6800dede163b59c4827057",
+    "sha256": "f141049ff14681b6cbad7a02caadf6a5aacd75f1529bfcdb6c8d8b47a6a22fee",
+    "embedding_dim": 1280,
+    "input_hw": [
+      256,
+      128
+    ],
+    "validation": "strict load and synthetic forward equivalence; benchmark not rerun"
+  }
+}

@@ -32,3 +32,19 @@ dist/
 build/
 *.egg-info/
 .pytest_cache/
+scripts/local_demo_config.bat
+
+# Private local demonstration files
+*.mkv
+*.mov
+*.webm
+*.safetensors
+
+# SST public pretrained allowlist
+private_diagnostics/
+diagnostics/
+local_demo_config.bat
+!/models/pretrained/sst_full_market1501.pt
+!/models/pretrained/sst_no_transformer_market1501.pt
+!/models/pretrained/sst_full_cuhk03.pt
+!/models/pretrained/sst_no_transformer_cuhk03.pt

@@ -4,7 +4,20 @@
 
 Reproducible research source for efficient person re-identification, containing the **checkpoint-compatible H13 architecture**, Market-1501 training/evaluation code, ablations, archived experiments, and multi-dataset comparison plots.
 
-**Not a general-purpose pretrained Re-ID model:** this repository **does not contain trained checkpoints**. Download datasets only from the original owners under their terms. See `NOTICE.md` and `docs/THIRD_PARTY_RIGHTS.md`.
+**Pretrained research models:** four seed-2026 SST-ReID checkpoints are provided under `models/pretrained/`. These are research models, not a guarantee of performance in new environments. Download datasets only from the original owners under their terms. See `NOTICE.md` and `docs/THIRD_PARTY_RIGHTS.md`.
+
+<!-- SST-FINAL-QUICKSTART -->
+## Pretrained quick start
+
+```bash
+python -m pip install -e ".[models]"
+python -m pip install ultralytics opencv-python
+python examples/hello_world.py person.jpg
+python examples/webcam.py 0
+python tools/diagnostic_gui.py --source 0
+```
+
+Use consenting participants or authorized recordings. The GUI's temporary IDs are predictions, not benchmark accuracy. See [pretrained models](docs/PRETRAINED.md) and [diagnostics](docs/DIAGNOSTICS.md).
 
 ## Quick start (Python 3.10+)
 
@@ -97,3 +110,26 @@ EfficientNet-B0 backbone; learnable GeM global anchor; 6×2=12 spatial tokens an
 ## License and permitted redistribution
 
 Original SST-ReID research code is provided under the **MIT License**; see [`LICENSE`](LICENSE). The software distribution identifies the license with SPDX identifier `MIT`. This grant does not cover dataset images, external checkpoints, upstream third-party code, or other materials outside the contributors' rights. Public release still requires confirmation by all rights holders. See [`NOTICE.md`](NOTICE.md) and [`docs/THIRD_PARTY_RIGHTS.md`](docs/THIRD_PARTY_RIGHTS.md).
+
+## Webcam or video: YOLO + SST-ReID
+
+Install the optional dependencies (install a compatible PyTorch/torchvision pair first):
+
+```bash
+python -m pip install -e ".[models,video-yolo]"
+python examples/04_webcam_video_demo.py --source 0 --checkpoint reported_epoch.pt --detector yolo --yolo-weights person_detector.pt
+python examples/04_webcam_video_demo.py --source video.mp4 --checkpoint reported_epoch.pt --detector yolo --yolo-weights person_detector.pt
+```
+
+Use locally obtained, authorized checkpoints. The example detects persons and extracts 1280-D normalized features in memory; temporary session labels are not ground-truth identities. Press Q or Esc to stop. See [video demo documentation](docs/WEBCAM_VIDEO_DEMO.md) for details and license limitations. This is not a benchmark.
+
+<!-- SST-PRETRAINED-START -->
+## Pretrained model quick start
+
+See [pretrained models and YOLO examples](docs/PRETRAINED.md).
+<!-- SST-PRETRAINED-END -->
+
+<!-- SST-DIAGNOSTICS -->
+## Minimal examples and diagnostics
+
+See [quick examples and diagnostic controls](docs/DIAGNOSTICS.md).
