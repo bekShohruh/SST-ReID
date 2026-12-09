@@ -1,5 +1,41 @@
 # SST-ReID — Sparse Spatial-Semantic Token Refinement for Person Re-Identification
 
+<!-- PYPI-SYNC -->
+[![PyPI](https://img.shields.io/pypi/v/sstreid-research)](https://pypi.org/project/sstreid-research/) [![Python](https://img.shields.io/pypi/pyversions/sstreid-research)](https://pypi.org/project/sstreid-research/) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
+## Install from PyPI
+
+The published release is [0.1.0rc2](https://pypi.org/project/sstreid-research/0.1.0rc2/), a pre-release.
+
+```bash
+python -m pip install "sstreid-research[models]==0.1.0rc2"
+```
+
+The wheel contains Python code, not pretrained weights. Clone this repository to obtain the four model files and example scripts:
+
+```bash
+git clone https://github.com/bekShohruh/SST-ReID.git
+cd SST-ReID
+python -m pip install ultralytics opencv-python
+python examples/hello_world.py person.jpg
+python examples/webcam.py 0
+python examples/webcam.py video.mp4
+python tools/diagnostic_gui.py --source 0
+```
+
+For an installed wheel used from another directory, pass the absolute path to the cloned `models/pretrained` directory:
+
+```python
+from sstreid_research.pretrained import load_pretrained
+from sstreid_research.models import embed_image
+model, device = load_pretrained("market1501", model_dir="/path/to/SST-ReID/models/pretrained")
+features = embed_image(model, "person.jpg", device=device)
+print(features.shape)  # (1280,)
+```
+
+Automatic downloading is not provided by this release. Use authorized imagery; session-local identity predictions are auxiliary demonstrations, not benchmark accuracy.
+
+
 [Status: MIT-licensed release candidate — public release still requires rights approval](NOTICE.md)
 
 Reproducible research source for efficient person re-identification, containing the **checkpoint-compatible H13 architecture**, Market-1501 training/evaluation code, ablations, archived experiments, and multi-dataset comparison plots.
@@ -101,7 +137,7 @@ See `docs/figures/COMPARISON_REPORT.md` for the full tabular comparisons and pro
 
 ## PyPI
 
-This project includes `pyproject.toml`, command-line tools, and a packaging workflow. **It has not been uploaded to PyPI yet.** Its proposed distribution name is `sstreid-research`, subject to name availability and owner approval. Public packaging should be done only after testing the wheel and license review.
+Published package: [sstreid-research 0.1.0rc2](https://pypi.org/project/sstreid-research/0.1.0rc2/). See the installation section above.
 
 ## Method and limitations
 

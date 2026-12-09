@@ -1,3 +1,8 @@
+## 0.1.0rc2
+
+- Published Python pre-release; corrected PyPI README image and documentation URLs.
+- Existing model architecture and benchmark evidence unchanged.
+
 # Changes
 
 ## 0.1.0rc1 (GitHub/PyPI release candidate; not published)
